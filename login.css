@@ -1,0 +1,85 @@
+#nav-logo{
+    width: 55px;
+    height: 55px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 55px;
+    background-color: white;
+
+}
+
+.nav-container{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-buttons{
+    width: 150px;
+    text-align: center;
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.338);
+    font-family: 'Arial', sans-serif;
+    font-size:larger;
+}
+
+body {
+    background-color: #fff0dd;
+    font-family: sans-serif;
+    color: rgb(155, 65, 65);
+}
+
+#logo-container{
+    display: flex;
+    justify-content: center;
+}
+
+#logo{
+    width: 100px;
+    height: 100px;
+}
+
+#parent-container{
+    text-align: center;
+}
+
+input{
+    font-size: 25px;
+    width: 400px;
+}
+
+button{
+    background-color: rgb(114, 114, 249);
+    color: white;
+    font-size: larger;
+    font-weight: 700;
+    width: 250px;
+    border: none;
+    border-radius: 25px;
+}
+
+footer{
+    height: 300px;
+    background-color: brown;
+    font-size: large;
+    font-weight: 500;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+#footer_a{
+    font-size: large;
+    font-weight: 500;
+    color: white;
+}

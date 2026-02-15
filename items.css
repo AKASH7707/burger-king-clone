@@ -1,0 +1,96 @@
+#nav-logo{
+    width: 55px;
+    height: 55px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 55px;
+}
+
+.nav-container{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-buttons{
+    width: 150px;
+    text-align: center;
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.338);
+    font-family: 'Arial', sans-serif;
+    font-size:larger;
+}
+
+h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+}
+
+.main-content{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(252, 248, 241);
+    height: 250px;
+}
+
+.main-content2{
+    width: 85%;
+}
+.menu-img{
+    width: 100px;
+    height: 100px;
+}
+.menu{
+    display: flex;
+    width: 114px;
+    height: 114px;
+    align-items: center;
+    background-color: white;
+    justify-content: center;
+}
+.menu-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.food-items{
+    width: 270px;
+    height: 150px;
+}
+.items{
+    background-color: white;
+}
+
+#parent-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    height: 1400px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(252, 248, 241);
+}
+
+.sec-2{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+span{
+    font-size: 25px;
+}
+
+button{
+    border-radius: 20px;
+    border: 1px solid sienna;
+    color: sienna;
+    background-color: white;
+    font-size: larger;
+}
